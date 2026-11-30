@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ilovemoney.fr/sitemap.xml
+Sitemap: https://www.ilovemoney.fr/sitemap.xml
